@@ -1,16 +1,45 @@
-## Hi there 👋
+# Wiam Ougga
 
-<!--
-**wiam31/wiam31** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Computer Engineering Student at AIAC (International Academy Mohammed VI of Civil Aviation)  
+ Passionate about Full Stack Development, DevOps & Cloud 
+ 
+---
 
-Here are some ideas to get you started:
+##  Portfolio
+ [https://wiam-ougga.netlify.app](https://wiam-ougga.netlify.app)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  Contact
+- 📧 Email: wiamougga@gmail.com  
+- 🔗 LinkedIn: [Wiam Ougga](https://www.linkedin.com/in/wiam-ougga-65b02a322/)  
+- 💻 GitHub: [github.com/wiam31](https://github.com/wiam31)
+
+---
+
+## 🚀 Featured Projects
+
+###  TourGuidEz
+Full-stack platform connecting tourists with certified local guides  
+- Frontend: React.js + Tailwind  
+- Backend: Spring Boot  
+- Auth: JWT  
+- Database: PostgreSQL  
+
+---
+
+###  Tetris Game (Java)
+- Java + Swing  
+- Game logic, animations, scoring system  
+
+---
+
+###  Cloud Infrastructure (Terraform)
+- AWS EC2 deployment  
+- Infrastructure as Code (IaC)  
+- Linux configuration  
+
+---
+
+##  Let's Connect!
+
+Feel free to reach out for collaboration or opportunities
+
